@@ -1,0 +1,4 @@
+- [Home](Home)
+- [Getting Started](GettingStarted)
+	- [Installation](Installation)
+	- [Configuration](Configuration)
