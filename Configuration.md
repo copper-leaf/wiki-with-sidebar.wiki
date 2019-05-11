@@ -1,0 +1,2 @@
+- `--verbose`, `-v`: turn on verbose logging
+- `--dry`: just print what should happen, instead of actually running it
